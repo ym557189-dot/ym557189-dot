@@ -1,15 +1,28 @@
 ## Hi Jo how are you to day 👋
-![Header image](https://raw.githubusercontent.com/jayrajroshan/jayrajroshan/master/Assets/GitHub_Header.jpg)
-<!-- You can create your own header images using Canva, it has a lot of templates. If you do, use the following link https://www.canva.com/join/celeriac-tread-jellyfish -->
-I'm a tech enthusiast who loves to learn about new things. Connect with me on LinkedIn.
+# 👋 Hi, I'm Yousef Mohammed
 
+💻 **Python Programmer | Translator | Language Learner**
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/jayrajroshan/)](https://www.linkedin.com/in/jayrajroshan/)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-e4405f?style=flat-square&logo=Instagram&logoColor=white&link=https://www.instagram.com/roshanjayraj/)](https://www.instagram.com/roshanjayraj/)
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mail@jayrajroshan1@gmail.com)](mailto:mail@jayrajroshan1@gmail.com)
+I'm Yousef Mohammed, a programmer and translator who is passionate about programming, languages, and technology.
 
-## ⚡ Skills:
-- Node.js
-- TypeScript
-- NestJS
-- Ethereum
+Currently, I'm learning **Python** and improving my programming skills to build projects, explore AI, and turn ideas into real applications.
+
+I'm also passionate about languages and communication, and I enjoy learning new languages and connecting with different cultures.
+
+---
+
+## 🚀 Currently Learning
+- 🐍 Python
+- 🤖 Artificial Intelligence & Vibe Coding
+- 🌍 Languages & Translation
+
+## 🛠️ Skills
+- Python (Learning)
+
+## 🌐 Languages
+- Arabic 🇪🇬
+- English 🇬🇧
+- German 🇩🇪
+
+## 📫 Connect With Me
+<!-- Add your social media links here -->
