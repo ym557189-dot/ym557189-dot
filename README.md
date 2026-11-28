@@ -1,4 +1,4 @@
-## Hi Jo how are you to day 👋
+
 # 👋 Hi, I'm Yousef Mohammed
 
 💻 **Python Programmer | Translator | Language Learner**
